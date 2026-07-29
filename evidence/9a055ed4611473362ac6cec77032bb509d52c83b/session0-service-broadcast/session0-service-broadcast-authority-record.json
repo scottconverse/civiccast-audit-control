@@ -1,0 +1,116 @@
+{
+  "source_sha": "9a055ed4611473362ac6cec77032bb509d52c83b",
+  "claim_id": "session0-service-broadcast",
+  "control_id": "session0-service-broadcast-authority-record",
+  "command": [
+    "Install CivicCastSession0Candidate as an Automatic LocalSystem NSSM service invoking the exact-candidate run_session0.ps1",
+    "Reboot Windows, remain logged out while the bounded 120-swap worker run executes, then verify boot time, Session 0 identity, pre-Explorer growth, clean exit, and retained transport stream",
+    "wsl -d Ubuntu-24.04 -- pytest tests/egress/test_gst_engine_wsl.py::test_build_play_teardown_clean"
+  ],
+  "environment": {
+    "hostname": "NVIDEABLACKWELL",
+    "os": "Microsoft Windows 11 Pro 10.0.26200",
+    "service_identity": "LocalSystem, Windows session 0",
+    "confidence_class": "3 - developer-machine runtime with pre-Explorer Session 0 service execution",
+    "tools": {
+      "CPython-Windows": "3.12.13",
+      "GStreamer-Windows": "1.28.5",
+      "FFmpeg-Windows": "8.1.1-essentials_build-www.gyan.dev",
+      "NSSM": "2.24-103-gdee49fc",
+      "CPython-WSL": "3.12.3",
+      "GStreamer-WSL": "1.24.2",
+      "pytest-WSL": "8.4.1"
+    }
+  },
+  "timestamps": {
+    "start": "2026-07-29T07:03:33.2470611Z",
+    "end": "2026-07-29T07:13:41.1232376Z",
+    "boot": "2026-07-29T07:03:14.5000000Z",
+    "first_interactive": "2026-07-29T07:14:13.8248510Z",
+    "verified": "2026-07-29T07:25:41.2223252Z"
+  },
+  "result": "pass",
+  "exit_status": 0,
+  "output_hashes": {
+    "postboot_proof_receipt_sha256": "83723f493fffba034f1079fbd6b82f3b68e3ceb7d33e872f9205382174d7a47a",
+    "session0_result_sha256": "5c1db7acf42eab1bde8ef542b4cd3f3124c26a5ea5dcd8a358381161ff77a830",
+    "session0_run_log_sha256": "52ee56aa10cb845c04715e53c330d6d10aa17d97245986416131f60b01f8ca17",
+    "session0_transport_stream_sha256": "0d0ad98ada25466f551937cb0d998d7508fc1d9177453666d12d5820e0256719",
+    "session0_graph_sha256": "33ffd14bf4054e4b8faf8226c9756b7bd7b23f27d665d3b3c23628d04c257753",
+    "wsl_bound_node_junit_sha256": "0ae6ad4b46d98243650d8b5965e684708f0f3d6dd34845d3641913f0eba00261"
+  },
+  "inputs": [
+    {
+      "role": "prose",
+      "path": ".agent-runs/native-windows/spike-session0/evidence/session0-service-broadcast.md",
+      "blob_id": "d18c4203a072ac388cf4b1769d36ac75e0fd692a"
+    },
+    {
+      "role": "code[0]",
+      "path": "civiccast/egress/gst/worker.py",
+      "blob_id": "7986a134b352424d9c0672f8c53a08507365d511"
+    },
+    {
+      "role": "code[1]",
+      "path": "civiccast/egress/gst/engine.py",
+      "blob_id": "ce845e19a14bbd5fbbb721fdb9146cedaa18e183"
+    },
+    {
+      "role": "code[2]",
+      "path": "civiccast/egress/gst/graph.py",
+      "blob_id": "476e7ec4311fd2a1929ac8663ddc2f62167f08ad"
+    },
+    {
+      "role": "code[3]",
+      "path": "civiccast/egress/gst/control.py",
+      "blob_id": "d082b89d08277a4408824aa507703226d5afaac9"
+    },
+    {
+      "role": "code[4]",
+      "path": "civiccast/egress/gst/audio_tap.py",
+      "blob_id": "338db038b43c0881bf41bee42a6d80b9864c32cc"
+    },
+    {
+      "role": "test",
+      "path": "tests/egress/test_gst_engine_wsl.py",
+      "blob_id": "4b57651d394a87c3233d754b8cd5df78e067ef77"
+    },
+    {
+      "role": "verifier[0]",
+      "path": "scripts/policy/check_claims_evidence.py",
+      "blob_id": "9b7ab9a7b8808109b3b2c6eb3ab2257e180fa24b"
+    },
+    {
+      "role": "verifier[1]",
+      "path": "docs/claims/claims-schema.json",
+      "blob_id": "9f8b8f5203a2b7d942190e2065649cd72a1094b2"
+    },
+    {
+      "role": "workflow",
+      "path": ".github/workflows/ci-test.yml",
+      "blob_id": "92ba385281c3fac334f79a4484037801fc7af9cf"
+    },
+    {
+      "role": "workflow_contract",
+      "path": "docs/claims/workflow-contract.yaml",
+      "blob_id": "05051b40d56f1d8a248c39666b7b978db5462094"
+    },
+    {
+      "role": "trust_root",
+      "path": "docs/claims/trust-root.yaml",
+      "blob_id": "79b8c37676a05253aff44d75406648b10097a529"
+    },
+    {
+      "role": "generator",
+      "path": "scripts/policy/emit_producer_meta.py",
+      "blob_id": "ed37496a372ccefcd54fb79cc67cd5772c0753a6"
+    },
+    {
+      "role": "fixtures[0]",
+      "path": ".agent-runs/native-windows/spike-session0/evidence/demo-graph.json",
+      "blob_id": "cacb14138ad758ca15c17efbb8c3aee37e18fa55"
+    }
+  ],
+  "origin_machine": "NVIDEABLACKWELL",
+  "raw_observation_ref": "Current-source pre-Explorer corroboration for CivicCast 9a055ed4611473362ac6cec77032bb509d52c83b: exact five-file engine copies ran as LocalSystem in Windows session 0 from 2026-07-29T07:03:33.2470611Z through 2026-07-29T07:13:41.1232376Z, completed 120 swaps with clean teardown, produced a fully decoded 384368256-byte H.264 transport stream, and recorded 40 adjacent strictly increasing probes before first interactive Explorer at 2026-07-29T07:14:13.8248510Z. The exact bound WSL node also passed. This record corroborates the committed historical observation and does not claim a new Security 4624 capture; the historical record remains the evidence for its original three-channel statement."
+}

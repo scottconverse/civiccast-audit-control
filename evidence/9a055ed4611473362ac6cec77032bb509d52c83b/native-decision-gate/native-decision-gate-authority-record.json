@@ -1,0 +1,115 @@
+{
+  "source_sha": "9a055ed4611473362ac6cec77032bb509d52c83b",
+  "claim_id": "native-decision-gate",
+  "control_id": "native-decision-gate-authority-record",
+  "command": [
+    "C:\\dev\\civiccast-session0-spike\\venv\\Scripts\\python.exe C:\\dev\\civiccast-session0-candidate-9a055ed4\\decision_gate.py",
+    "Run a four-swap worker, hard-kill and reap a second worker, immediately relaunch it, then launch three concurrent eight-swap workers with distinct outputs",
+    "Decode every retained H.264 transport stream with FFmpeg and inspect each with ffprobe",
+    "wsl -d Ubuntu-24.04 -- pytest tests/egress/test_gst_engine_wsl.py::test_swap_role_continuity"
+  ],
+  "environment": {
+    "hostname": "NVIDEABLACKWELL",
+    "os": "Microsoft Windows 11 Pro 10.0.26200",
+    "confidence_class": "3 - developer-machine native Windows runtime plus bound WSL regression",
+    "tools": {
+      "CPython-Windows": "3.12.13",
+      "GStreamer-Windows": "1.28.5",
+      "FFmpeg-Windows": "8.1.1-essentials_build-www.gyan.dev",
+      "CPython-WSL": "3.12.3",
+      "GStreamer-WSL": "1.24.2",
+      "pytest-WSL": "8.4.1"
+    }
+  },
+  "timestamps": {
+    "start": "2026-07-29T06:07:13.035109Z",
+    "end": "2026-07-29T06:07:52.769767Z",
+    "wsl_regression": "2026-07-29T07:28:46.928275Z"
+  },
+  "result": "pass",
+  "exit_status": 0,
+  "output_hashes": {
+    "decision_gate_result_sha256": "9871532a7a1deab80c07c6ff0264a1b5d4c400a6d16ee1bf91d89a718b4e8a5d",
+    "hot_swap_transport_stream_sha256": "e0977e741f911964a098068a236413c154863606e609a06441fee461e2502ebb",
+    "hard_killed_partial_transport_stream_sha256": "6681ae1cf9430128346ddfdd59b45b19a37820749f12ea9345a3b748c5f1c7de",
+    "immediate_relaunch_transport_stream_sha256": "c12d8e62470e8b79cd7ed77e9e7fcb5e86cf1a39ad5cb34f16036ecdf0a7d81f",
+    "channel_1_transport_stream_sha256": "39ed9f1fcfc57d220c731e4be34d1a96777cdf858e54ee8f74089958b10e9a40",
+    "channel_2_transport_stream_sha256": "be7bb7c67b571596f81f21e657fddd2a3732a704185fd72ca3b2cb9be5630b64",
+    "channel_3_transport_stream_sha256": "7481ced28490208ddacc3fc7d794982b0ba86546a870c14c95e2d67829b2c2e5",
+    "wsl_swap_continuity_junit_sha256": "a9c049154719fa802ceb20c6c4fcfcdc8b99fee3efb552a45f03cb802dc48dd8"
+  },
+  "inputs": [
+    {
+      "role": "prose",
+      "path": ".agent-runs/native-windows/spike-decision-gate/evidence/native-engine-gate.md",
+      "blob_id": "cfabddd3b3045006af1c4b995277aeaa42f4b4ff"
+    },
+    {
+      "role": "code[0]",
+      "path": "civiccast/egress/gst/worker.py",
+      "blob_id": "7986a134b352424d9c0672f8c53a08507365d511"
+    },
+    {
+      "role": "code[1]",
+      "path": "civiccast/egress/gst/engine.py",
+      "blob_id": "ce845e19a14bbd5fbbb721fdb9146cedaa18e183"
+    },
+    {
+      "role": "code[2]",
+      "path": "civiccast/egress/gst/graph.py",
+      "blob_id": "476e7ec4311fd2a1929ac8663ddc2f62167f08ad"
+    },
+    {
+      "role": "code[3]",
+      "path": "civiccast/egress/gst/control.py",
+      "blob_id": "d082b89d08277a4408824aa507703226d5afaac9"
+    },
+    {
+      "role": "code[4]",
+      "path": "civiccast/egress/gst/audio_tap.py",
+      "blob_id": "338db038b43c0881bf41bee42a6d80b9864c32cc"
+    },
+    {
+      "role": "test",
+      "path": "tests/egress/test_gst_engine_wsl.py",
+      "blob_id": "4b57651d394a87c3233d754b8cd5df78e067ef77"
+    },
+    {
+      "role": "verifier[0]",
+      "path": "scripts/policy/check_claims_evidence.py",
+      "blob_id": "9b7ab9a7b8808109b3b2c6eb3ab2257e180fa24b"
+    },
+    {
+      "role": "verifier[1]",
+      "path": "docs/claims/claims-schema.json",
+      "blob_id": "9f8b8f5203a2b7d942190e2065649cd72a1094b2"
+    },
+    {
+      "role": "workflow",
+      "path": ".github/workflows/ci-test.yml",
+      "blob_id": "92ba385281c3fac334f79a4484037801fc7af9cf"
+    },
+    {
+      "role": "workflow_contract",
+      "path": "docs/claims/workflow-contract.yaml",
+      "blob_id": "05051b40d56f1d8a248c39666b7b978db5462094"
+    },
+    {
+      "role": "trust_root",
+      "path": "docs/claims/trust-root.yaml",
+      "blob_id": "79b8c37676a05253aff44d75406648b10097a529"
+    },
+    {
+      "role": "generator",
+      "path": "scripts/policy/emit_producer_meta.py",
+      "blob_id": "ed37496a372ccefcd54fb79cc67cd5772c0753a6"
+    },
+    {
+      "role": "fixtures[0]",
+      "path": "civiccast/egress/gst/graph.py",
+      "blob_id": "476e7ec4311fd2a1929ac8663ddc2f62167f08ad"
+    }
+  ],
+  "origin_machine": "NVIDEABLACKWELL",
+  "raw_observation_ref": "Current-source decision-gate rerun for CivicCast 9a055ed4611473362ac6cec77032bb509d52c83b used byte-identical copies of worker.py, engine.py, graph.py, control.py, and audio_tap.py. The four-swap hot-source run, hard-kill/reap/immediate relaunch, and three overlapping concurrent eight-swap channels all produced distinct retained H.264 transport streams that passed FFmpeg decode and ffprobe inspection; completed workers reported clean teardown. The exact bound WSL swap-continuity node also passed. Worker stderr retained warnings for an unavailable optional giolibproxy.dll dependency; they are disclosed here and did not prevent worker success, transport generation, or independent decode. This current-source evidence corroborates the committed historical decision-gate observation without reasserting that current engine files are unmodified from the spike-time snapshot."
+}
