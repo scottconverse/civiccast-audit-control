@@ -1,10 +1,8 @@
-# Canonical Verdicts
+# Historical Review Records
 
-Store verdicts as:
-
-`verdicts/<slice>/<40-character-civiccast-source-sha>.md`
-
-Every record follows `AUDIT_PROTOCOL.md` section 7 and binds one verdict to one CivicCast source SHA and one Codex thread ID. Verdicts never carry across commits.
+This directory preserves earlier program verdicts for history. New independent
+reviews do not require a record here, a prescribed filename, or an exact-SHA
+authorization token.
 
 Do not commit secrets or exploitable vulnerability details. Use the security-embargo lane in `AUDIT_PROTOCOL.md`.
 
